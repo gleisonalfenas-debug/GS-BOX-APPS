@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T18:34:35.717172+00:00",
+  "updated": "2026-12-29T18:38:12.920007+00:00",
   "files": [
     {
       "id": "launcher-0-18-0",
@@ -9,7 +9,8 @@
       "name": "launcher-0-18-0-0.18.0.apk",
       "size": 26729298,
       "sha256": "376fc528c880cdf7c7c04b2d3708c69f911144498218babb6300808b772af32e",
-      "url": "https://github.com/gleisonalfenas-debug/GS-BOX-APPS/releases/download/launcher-0-18-0-0.18.0/launcher-0-18-0-0.18.0.apk"
+      "url": "https://github.com/gleisonalfenas-debug/GS-BOX-APPS/releases/download/launcher-0-18-0-0.18.0/launcher-0-18-0-0.18.0.apk",
+      "icon": "https://raw.githubusercontent.com/gleisonalfenas-debug/GS-BOX-APPS/main/icons/launcher-0-18-0-5a3e2e6c538c.png"
     },
     {
       "id": "pixel-player",
