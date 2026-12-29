@@ -1,5 +1,15 @@
 {
   "schema": 1,
   "updated": "2026-12-29",
-  "files": []
+  "files": [
+    {
+      "id": "gs-box-transfer-pro",
+      "title": "GS Box Transfer PRO (Teste de download)",
+      "version": "0.2.0",
+      "name": "GS-Box-Transfer-PRO-0.2.0-TESTE.apk",
+      "size": 19716,
+      "sha256": "f77a4dffee0da3cb2abd358876938379345c6bf66182e257be63c86f941705e1",
+      "url": "https://github.com/gleisonalfenas-debug/GS-BOX-APPS/releases/download/receptor-0.2.0/GS-Box-Transfer-PRO-0.2.0-TESTE.apk"
+    }
+  ]
 }
