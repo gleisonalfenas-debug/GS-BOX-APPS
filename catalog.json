@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T18:20:18.010721+00:00",
+  "updated": "2026-12-29T18:20:43.662952+00:00",
   "files": [
     {
       "id": "gs-box-transfer-pro",
@@ -19,15 +19,6 @@
       "size": 26729298,
       "sha256": "376fc528c880cdf7c7c04b2d3708c69f911144498218babb6300808b772af32e",
       "url": "https://github.com/gleisonalfenas-debug/GS-BOX-APPS/releases/download/launcher-0-18-0-0.18.0/launcher-0-18-0-0.18.0.apk"
-    },
-    {
-      "id": "unitv",
-      "title": "unitv",
-      "version": "4.23.3.00",
-      "name": "unitv-4.23.3.00.apk",
-      "size": 29082586,
-      "sha256": "63163d0b85148deb76d7b19ce104ecbf3d7ed288c63de43f09bb97ab02aba346",
-      "url": "https://github.com/gleisonalfenas-debug/GS-BOX-APPS/releases/download/unitv-4.23.3.00/unitv-4.23.3.00.apk"
     },
     {
       "id": "pixel-player",
