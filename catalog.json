@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T18:42:16.726940+00:00",
+  "updated": "2026-12-29T18:43:08.170065+00:00",
   "files": [
     {
       "id": "launcher-0-18-0",
@@ -43,15 +43,6 @@
       "icon": "https://raw.githubusercontent.com/gleisonalfenas-debug/GS-BOX-APPS/main/icons/unitv-50a63cc4e8fb.png"
     },
     {
-      "id": "gs-box-transfer-pro",
-      "title": "GS Box Transfer PRO",
-      "version": "0.3.2",
-      "name": "GS-Box-Transfer-PRO-0.3.2-TESTE.apk",
-      "size": 58426,
-      "sha256": "7aaf9c3d2d6f2e46bec17a752f4ef3b33f55ab8ba7cb883d3ae69db95f4495f5",
-      "url": "https://github.com/gleisonalfenas-debug/GS-BOX-APPS/releases/download/receptor-0.3.2/GS-Box-Transfer-PRO-0.3.2-TESTE.apk"
-    },
-    {
       "id": "uniplayxciptv",
       "title": "Uniplay xciptv",
       "version": "uniplayxciptv",
@@ -60,6 +51,15 @@
       "sha256": "cc499875fdd0679e852ea538d7e4de401b786b8d38df98ec3ea44f9b26af4947",
       "url": "https://github.com/gleisonalfenas-debug/GS-BOX-APPS/releases/download/uniplayxciptv-uniplayxciptv/uniplayxciptv-uniplayxciptv.apk",
       "icon": "https://raw.githubusercontent.com/gleisonalfenas-debug/GS-BOX-APPS/main/icons/uniplayxciptv-5ab5f52671f6.png"
+    },
+    {
+      "id": "gs-box-transfer-pro",
+      "title": "GS Box Transfer PRO",
+      "version": "0.3.4",
+      "name": "GS-Box-Transfer-PRO-0.3.4-TESTE.apk",
+      "size": 59523,
+      "sha256": "0ac851c86622f1610b3a449611897560c49af5f0256aec98cc087a63a136d9a4",
+      "url": "https://github.com/gleisonalfenas-debug/GS-BOX-APPS/releases/download/receptor-0.3.4/GS-Box-Transfer-PRO-0.3.4-TESTE.apk"
     }
   ]
 }
