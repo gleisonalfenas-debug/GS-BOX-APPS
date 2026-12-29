@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T18:55:54.156643+00:00",
+  "updated": "2026-12-29T18:56:06.270245+00:00",
   "files": [
     {
       "id": "launcher-0-18-0",
@@ -45,7 +45,7 @@
     {
       "id": "uniplayxciptv",
       "title": "Uniplay xciptv",
-      "version": "uniplayxciptv",
+      "version": "6.0",
       "name": "uniplayxciptv-uniplayxciptv.apk",
       "size": 76390503,
       "sha256": "cc499875fdd0679e852ea538d7e4de401b786b8d38df98ec3ea44f9b26af4947",
