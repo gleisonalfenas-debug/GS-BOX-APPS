@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T18:22:20.568617+00:00",
+  "updated": "2026-12-29T18:23:28.156691+00:00",
   "files": [
     {
       "id": "gs-box-transfer-pro",
@@ -38,6 +38,16 @@
       "sha256": "63163d0b85148deb76d7b19ce104ecbf3d7ed288c63de43f09bb97ab02aba346",
       "url": "https://github.com/gleisonalfenas-debug/GS-BOX-APPS/releases/download/uniplay-uniplay/uniplay-uniplay.apk",
       "icon": "https://raw.githubusercontent.com/gleisonalfenas-debug/GS-BOX-APPS/main/icons/uniplay-1e9f232cd95d.png"
+    },
+    {
+      "id": "unitv",
+      "title": "UNITV",
+      "version": "Unitv",
+      "name": "unitv-Unitv.apk",
+      "size": 41329766,
+      "sha256": "71aeb61b995320bd19352c94c9b3ca8cc4b991fc8e9541a20e5a570f37579c4d",
+      "url": "https://github.com/gleisonalfenas-debug/GS-BOX-APPS/releases/download/unitv-Unitv/unitv-Unitv.apk",
+      "icon": "https://raw.githubusercontent.com/gleisonalfenas-debug/GS-BOX-APPS/main/icons/unitv-50a63cc4e8fb.png"
     }
   ]
 }
