@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T18:32:02.644131+00:00",
+  "updated": "2026-12-29T18:34:35.717172+00:00",
   "files": [
     {
       "id": "launcher-0-18-0",
@@ -18,7 +18,8 @@
       "name": "pixel-player-pixel-player.apk",
       "size": 84992903,
       "sha256": "2bda7455c4feda1590b09aad66c07e5dca1721608e5d5efa3e95e4a44aefca1b",
-      "url": "https://github.com/gleisonalfenas-debug/GS-BOX-APPS/releases/download/pixel-player-pixel-player/pixel-player-pixel-player.apk"
+      "url": "https://github.com/gleisonalfenas-debug/GS-BOX-APPS/releases/download/pixel-player-pixel-player/pixel-player-pixel-player.apk",
+      "icon": "https://raw.githubusercontent.com/gleisonalfenas-debug/GS-BOX-APPS/main/icons/pixel-player-6580a6ea6584.png"
     },
     {
       "id": "uniplay",
