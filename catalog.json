@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T18:20:43.662952+00:00",
+  "updated": "2026-12-29T18:22:20.568617+00:00",
   "files": [
     {
       "id": "gs-box-transfer-pro",
@@ -28,6 +28,16 @@
       "size": 84992903,
       "sha256": "2bda7455c4feda1590b09aad66c07e5dca1721608e5d5efa3e95e4a44aefca1b",
       "url": "https://github.com/gleisonalfenas-debug/GS-BOX-APPS/releases/download/pixel-player-pixel-player/pixel-player-pixel-player.apk"
+    },
+    {
+      "id": "uniplay",
+      "title": "UNIPLAY",
+      "version": "uniplay",
+      "name": "uniplay-uniplay.apk",
+      "size": 29082586,
+      "sha256": "63163d0b85148deb76d7b19ce104ecbf3d7ed288c63de43f09bb97ab02aba346",
+      "url": "https://github.com/gleisonalfenas-debug/GS-BOX-APPS/releases/download/uniplay-uniplay/uniplay-uniplay.apk",
+      "icon": "https://raw.githubusercontent.com/gleisonalfenas-debug/GS-BOX-APPS/main/icons/uniplay-1e9f232cd95d.png"
     }
   ]
 }
