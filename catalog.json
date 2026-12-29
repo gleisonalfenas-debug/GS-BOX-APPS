@@ -1,16 +1,7 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T18:23:28.156691+00:00",
+  "updated": "2026-12-29T18:27:34.343182+00:00",
   "files": [
-    {
-      "id": "gs-box-transfer-pro",
-      "title": "GS Box Transfer PRO",
-      "version": "0.3.0",
-      "name": "GS-Box-Transfer-PRO-0.3.0-TESTE.apk",
-      "size": 57056,
-      "sha256": "0f40ef7e0e3d221c22f2ae75517730b50ad06a095d5513ced6f31e8fea1ef034",
-      "url": "https://github.com/gleisonalfenas-debug/GS-BOX-APPS/releases/download/receptor-0.3.0/GS-Box-Transfer-PRO-0.3.0-TESTE.apk"
-    },
     {
       "id": "launcher-0-18-0",
       "title": "launcher-0.18.0",
@@ -48,6 +39,15 @@
       "sha256": "71aeb61b995320bd19352c94c9b3ca8cc4b991fc8e9541a20e5a570f37579c4d",
       "url": "https://github.com/gleisonalfenas-debug/GS-BOX-APPS/releases/download/unitv-Unitv/unitv-Unitv.apk",
       "icon": "https://raw.githubusercontent.com/gleisonalfenas-debug/GS-BOX-APPS/main/icons/unitv-50a63cc4e8fb.png"
+    },
+    {
+      "id": "gs-box-transfer-pro",
+      "title": "GS Box Transfer PRO",
+      "version": "0.3.1",
+      "name": "GS-Box-Transfer-PRO-0.3.1-TESTE.apk",
+      "size": 58008,
+      "sha256": "edb792afb86249b372b18a703e29bb0aa07b1f19578266762e49dae3bc790052",
+      "url": "https://github.com/gleisonalfenas-debug/GS-BOX-APPS/releases/download/receptor-0.3.1/GS-Box-Transfer-PRO-0.3.1-TESTE.apk"
     }
   ]
 }
