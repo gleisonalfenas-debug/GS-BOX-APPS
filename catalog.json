@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2027-01-02T11:05:57.682285+00:00",
+  "updated": "2027-01-02T11:06:21.751987+00:00",
   "files": [
     {
       "id": "launcher-0-18-0",
@@ -65,11 +65,13 @@
     {
       "id": "gs-box-transfer-pro",
       "title": "GS Box Transfer PRO",
-      "version": "0.3.7",
-      "name": "GS-Box-Transfer-PRO-0.3.7-TESTE.apk",
-      "size": 63393,
-      "sha256": "cc5492f10c0ccf0fa9cccb35fa6bba67cf58e45a36cd36b48cadcf236822a56e",
-      "url": "https://github.com/gleisonalfenas-debug/GS-BOX-APPS/releases/download/receptor-0.3.7/GS-Box-Transfer-PRO-0.3.7-TESTE.apk"
+      "version": "0.3.8",
+      "packageName": "br.com.gsbox.transfer",
+      "versionCode": 11,
+      "name": "GS-Box-Transfer-PRO-0.3.8-TESTE.apk",
+      "size": 69772,
+      "sha256": "d36c92c52ab9229bb0c43a22cb3afc8cd105312e8307bc136d67cfe9db26ad5c",
+      "url": "https://github.com/gleisonalfenas-debug/GS-BOX-APPS/releases/download/receptor-0.3.8/GS-Box-Transfer-PRO-0.3.8-TESTE.apk"
     }
   ]
 }
