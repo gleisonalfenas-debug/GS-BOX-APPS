@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T19:29:03.998222+00:00",
+  "updated": "2027-01-02T11:05:57.682285+00:00",
   "files": [
     {
       "id": "launcher-0-18-0",
@@ -10,7 +10,9 @@
       "size": 26729298,
       "sha256": "376fc528c880cdf7c7c04b2d3708c69f911144498218babb6300808b772af32e",
       "url": "https://github.com/gleisonalfenas-debug/GS-BOX-APPS/releases/download/launcher-0-18-0-0.18.0/launcher-0-18-0-0.18.0.apk",
-      "icon": "https://raw.githubusercontent.com/gleisonalfenas-debug/GS-BOX-APPS/main/icons/launcher-0-18-0-5a3e2e6c538c.png"
+      "icon": "https://raw.githubusercontent.com/gleisonalfenas-debug/GS-BOX-APPS/main/icons/launcher-0-18-0-5a3e2e6c538c.png",
+      "packageName": "me.efesser.flauncher",
+      "versionCode": 366
     },
     {
       "id": "pixel-player",
@@ -20,7 +22,9 @@
       "size": 84992903,
       "sha256": "2bda7455c4feda1590b09aad66c07e5dca1721608e5d5efa3e95e4a44aefca1b",
       "url": "https://github.com/gleisonalfenas-debug/GS-BOX-APPS/releases/download/pixel-player-pixel-player/pixel-player-pixel-player.apk",
-      "icon": "https://raw.githubusercontent.com/gleisonalfenas-debug/GS-BOX-APPS/main/icons/pixel-player-6580a6ea6584.png"
+      "icon": "https://raw.githubusercontent.com/gleisonalfenas-debug/GS-BOX-APPS/main/icons/pixel-player-6580a6ea6584.png",
+      "packageName": "com.imonster.pixel.player",
+      "versionCode": 20202
     },
     {
       "id": "uniplay",
@@ -30,7 +34,9 @@
       "size": 29082586,
       "sha256": "63163d0b85148deb76d7b19ce104ecbf3d7ed288c63de43f09bb97ab02aba346",
       "url": "https://github.com/gleisonalfenas-debug/GS-BOX-APPS/releases/download/uniplay-uniplay/uniplay-uniplay.apk",
-      "icon": "https://raw.githubusercontent.com/gleisonalfenas-debug/GS-BOX-APPS/main/icons/uniplay-1e9f232cd95d.png"
+      "icon": "https://raw.githubusercontent.com/gleisonalfenas-debug/GS-BOX-APPS/main/icons/uniplay-1e9f232cd95d.png",
+      "packageName": "com.uplay.android.one",
+      "versionCode": 1190
     },
     {
       "id": "unitv",
@@ -40,7 +46,9 @@
       "size": 41329766,
       "sha256": "71aeb61b995320bd19352c94c9b3ca8cc4b991fc8e9541a20e5a570f37579c4d",
       "url": "https://github.com/gleisonalfenas-debug/GS-BOX-APPS/releases/download/unitv-Unitv/unitv-Unitv.apk",
-      "icon": "https://raw.githubusercontent.com/gleisonalfenas-debug/GS-BOX-APPS/main/icons/unitv-50a63cc4e8fb.png"
+      "icon": "https://raw.githubusercontent.com/gleisonalfenas-debug/GS-BOX-APPS/main/icons/unitv-50a63cc4e8fb.png",
+      "packageName": "com.global.unitviptv",
+      "versionCode": 42303
     },
     {
       "id": "uniplayxciptv",
@@ -50,7 +58,9 @@
       "size": 76390503,
       "sha256": "cc499875fdd0679e852ea538d7e4de401b786b8d38df98ec3ea44f9b26af4947",
       "url": "https://github.com/gleisonalfenas-debug/GS-BOX-APPS/releases/download/uniplayxciptv-uniplayxciptv/uniplayxciptv-uniplayxciptv.apk",
-      "icon": "https://raw.githubusercontent.com/gleisonalfenas-debug/GS-BOX-APPS/main/icons/uniplayxciptv-5ab5f52671f6.png"
+      "icon": "https://raw.githubusercontent.com/gleisonalfenas-debug/GS-BOX-APPS/main/icons/uniplayxciptv-5ab5f52671f6.png",
+      "packageName": "com.nathnetwork.uniplay",
+      "versionCode": 801
     },
     {
       "id": "gs-box-transfer-pro",
